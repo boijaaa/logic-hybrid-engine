@@ -58,6 +58,6 @@ Each module keeps its own source, inputs and generated reports. Reference tests 
 
 See [EXPERIMENTS.md](docs/EXPERIMENTS.md) for aggregate observations and limitations.
 
-## Reuse
+## License
 
-No license has yet been selected.
+[MIT](LICENSE)
