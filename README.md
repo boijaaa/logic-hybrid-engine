@@ -46,7 +46,7 @@ bash scripts/test_reference.sh
 bash scripts/run_native.sh
 ```
 
-Each module keeps its own source, inputs and generated reports. Reference tests are included for all six modules. Native compilation on the sanitized fixtures is not yet verified in the release preparation environment; a GitHub Actions workflow is provided to perform it.
+Each module keeps its own source, inputs and generated reports. Reference tests are included for all six modules. Native compilation on the sanitized fixtures is verified by GitHub Actions: on Ubuntu, all six modules compile with GHC and rustc, and their outputs match the Python reference or the frozen predictions.
 
 ## Scientific scope
 
