@@ -1,0 +1,12 @@
+different-holders	1	p013	A	C	Agent	Belief	trusts	D	Agent	+	same_time	synthetic	A believes C trusts D
+different-holders	1	p014	B	C	Agent	Belief	trusts	D	Agent	-	same_time	synthetic	B believes C does not trust D
+same-holder-conflict	1	p015	A	C	Agent	Belief	trusts	D	Agent	+	same_time	synthetic	A believes C trusts D
+same-holder-conflict	1	p016	A	C	Agent	Belief	trusts	D	Agent	-	same_time	synthetic	A believes C does not trust D
+different-times	1	p017	A	C	Agent	Belief	trusts	D	Agent	+	t1	synthetic	A believes C trusts D at t1
+different-times	2	p018	A	C	Agent	Belief	trusts	D	Agent	-	t2	synthetic	A believes C does not trust D at t2
+different-modes	1	p019	A	C	Agent	Claim	trusts	D	Agent	+	same_time	synthetic	A claims C trusts D
+different-modes	1	p020	A	C	Agent	Belief	trusts	D	Agent	-	same_time	synthetic	A believes C does not trust D
+missing-owner	1	p021	?	C	Agent	Belief	trusts	D	Agent	+	same_time	synthetic	Holder unknown
+mixed-owner-same-policy	1	p022	A	C	Agent	Claim	has_key	key	Resource	+	same_time	synthetic	A claims C has key
+mixed-owner-same-policy	2	p023	B	C	Agent	Claim	has_permit	permit	Resource	+	same_time	synthetic	B claims C has permit
+unresolved-seed	1	p024	A	C	Agent	Claim	has_key	key	Resource	+	same_time	synthetic	A claims C has key

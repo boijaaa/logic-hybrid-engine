@@ -1,0 +1,14 @@
+good	source-cycle	target-good
+negative	source-cycle	target-negative
+known	source-cycle	target-known
+mixed	source-cycle	target-mixed
+unknown	source-cycle	target-unknown
+scope	source-cycle	target-scope
+mode	source-cycle	target-mode
+direction	source-cycle	target-direction
+type	source-cycle	target-type
+ambiguous	source-cycle	target-ambiguous
+source-conflict	source-conflict	target-good
+source-mixed	source-mixed	target-good
+latent	source-latent	target-latent
+complete	source-latent	target-complete

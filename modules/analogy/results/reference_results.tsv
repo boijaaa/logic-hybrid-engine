@@ -1,0 +1,15 @@
+job	step	mapping	anchors	source_edge	kind	relation	from	to	status	source_holders	target_holders
+ambiguous	2	a:u,b:v,c:w	e001:e033,e002:e034	e003	COMPLETE	inhibits	other cost	other stimulus	CONDITIONAL_ANALOGY	SourceA	Target
+ambiguous	2	a:x,b:y,c:z	e001:e031,e002:e032	e003	COMPLETE	inhibits	cost	stimulus	CONDITIONAL_ANALOGY	SourceA	Target
+complete	2	a:x,b:y,c:z	e134:e139,e135:e140	e136	EXTEND	elicits	queue	?InternalState	LATENT_VARIABLE_HYPOTHESIS	Source	Target
+good	2	a:x,b:y,c:z	e001:e011,e002:e012	e003	COMPLETE	inhibits	cost	stimulus	CONDITIONAL_ANALOGY	SourceA	Target
+known	2	a:x,b:y,c:z	e001:e016,e002:e017	e003	COMPLETE	inhibits	cost	stimulus	CONDITIONAL_ANALOGY	SourceA	Target
+latent	2	a:x,b:y,c:z	e134:e137,e135:e138	e136	EXTEND	elicits	queue	?InternalState	LATENT_VARIABLE_HYPOTHESIS	Source	Target
+mixed	2	a:x,b:y,c:z	e001:e019,e002:e020	e003	COMPLETE	inhibits	cost	stimulus	BLOCKED_TARGET_MIXED_HOLDERS	SourceA	Other,Target
+mode	2	a:x,b:y,c:z	e001:e025,e002:e026	e003	COMPLETE	inhibits	cost	stimulus	BLOCKED_TARGET_MIXED_MODES	SourceA	Target
+negative	2	a:x,b:y,c:z	e001:e013,e002:e014	e003	COMPLETE	inhibits	cost	stimulus	CONDITIONAL_ANALOGY	SourceA	Target
+negative	3	a:x,b:y,c:z	e001:e013,e002:e014	e003	COMPLETE	inhibits	cost	stimulus	BLOCKED_TARGET_CONFLICT	SourceA	Target
+scope	2	a:x,b:y,c:z	e001:e023,e002:e024	e003	COMPLETE	inhibits	cost	stimulus	BLOCKED_TARGET_MIXED_SCOPES	SourceA	Target
+source-conflict	2	a:x,b:y,c:z	e004:e011,e005:e012	e006	COMPLETE	inhibits	cost	stimulus	BLOCKED_SOURCE_CONFLICT	SourceA	Target
+source-mixed	2	a:x,b:y,c:z	e008:e011,e009:e012	e010	COMPLETE	inhibits	cost	stimulus	BLOCKED_SOURCE_MIXED_HOLDERS	SourceA,SourceB	Target
+unknown	2	a:x,b:y,c:z	e001:e021,e002:e022	e003	COMPLETE	inhibits	cost	stimulus	BLOCKED_TARGET_UNKNOWN_OWNER	SourceA	?,Target

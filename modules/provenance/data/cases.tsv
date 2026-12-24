@@ -1,0 +1,7 @@
+different-holders	multi	trusts
+same-holder-conflict	same	trusts
+different-times	same	trusts
+different-modes	same	trusts
+missing-owner	same	trusts
+mixed-owner-same-policy	same	has_key,has_permit
+unresolved-seed	same	has_key,has_permit

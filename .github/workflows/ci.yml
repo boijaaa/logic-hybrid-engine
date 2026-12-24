@@ -1,0 +1,10 @@
+name: Synthetic fixture tests
+on: [push, pull_request, workflow_dispatch]
+jobs:
+  native-and-reference:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update && sudo apt-get install -y ghc rustc python3
+      - run: bash scripts/test_reference.sh
+      - run: bash scripts/run_native.sh

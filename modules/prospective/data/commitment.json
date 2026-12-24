@@ -1,0 +1,25 @@
+{
+  "protocol": "LHE-v2.5-prospective-v1",
+  "case_count": 12,
+  "candidate_count": 48,
+  "primary": "layer-only",
+  "secondary": [
+    "full",
+    "stay",
+    "switch",
+    "uniform-random-expected"
+  ],
+  "tie_credit": "1/k if answer is in top k tied candidates; otherwise 0",
+  "out_of_set": "X, credit 0 for every model, counted in all-case denominator; report separately",
+  "missing": "do not score final until all 12 answers are received",
+  "sha256": {
+    "data/frozen_weights.tsv": "4b09241e31571a2daf959cbb06117b05ea77a9fe13f4b27d7b7d7e34803ed9b6",
+    "data/candidates.tsv": "4c2a467e675bffa4deb5f3c48d079c439afb777f723d39ec970f7ae9de3e6e34",
+    "data/questions.md": "2127ff8d65b0dd6e2dcd67fdb5f7a9bf6ca67cdbc6f29204315ce45d43005bf3",
+    "results/frozen_predictions.tsv": "ce173db7925bbe8d6ca1488775341f3b5d1d2cf533f3eb9b08ff6c485abc977a",
+    "haskell/Main.hs": "31a86ea508716cc086b9fb1e75f82f625fa5eb84d19d87dfb5f0c0c9a1686c62",
+    "rust/main.rs": "37cae58e4f5fe76623d171e57d3c9406b90cc7dd40790c975f55312c49da4f0a",
+    "tests/grade.py": "c5ccf0ce54e4608dccdfa1f950f571813f79a96f61d88a3432ef261a7f855874",
+    "tests/freeze.py": "d5e0bdf9e89e65f595fe56a437ee1e3d1d68c0a7c120d52627ec07dac8299801"
+  }
+}

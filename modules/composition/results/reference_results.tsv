@@ -1,0 +1,16 @@
+case	step	relation	from	to	proof	status	holders
+alternative-proof	1	implies	a	d	p022,p023	DERIVED_IN_CONTEXT	A
+alternative-proof	1	implies	a	d	p024,p025	CONDITIONAL_MULTI_SOURCE	A,B
+conflict-conclusion	1	implies	a	c	p016,p017	BLOCKED_CONCLUSION_CONFLICT	A
+conflict-premise	1	implies	a	c	p019,p020	BLOCKED_PREMISE_CONFLICT	A
+cycle	1	implies	b	c	p029,p030	DERIVED_IN_CONTEXT	A
+mixed-mode	2	implies	a	c	p010,p011	BLOCKED_MODE_MISMATCH	A
+mixed-owner	2	implies	a	c	p008,p009	CONDITIONAL_MULTI_SOURCE	A,B
+mixed-scope	2	implies	a	c	p012,p013	BLOCKED_SCOPE_MISMATCH	A
+other-holder-negative	1	implies	a	c	p038,p039	DERIVED_IN_CONTEXT	A
+requires	1	requires	a	c	p032,p033	DERIVED_IN_CONTEXT	A
+three-link	2	implies	a	c	p005,p006	DERIVED_IN_CONTEXT	A
+three-link	3	implies	a	c	p005,p006	DERIVED_IN_CONTEXT	A
+three-link	3	implies	a	d	p005,p006,p007	DERIVED_IN_CONTEXT	A
+three-link	3	implies	b	d	p006,p007	DERIVED_IN_CONTEXT	A
+unknown-owner	2	implies	a	c	p014,p015	BLOCKED_UNKNOWN_OWNER	?,A

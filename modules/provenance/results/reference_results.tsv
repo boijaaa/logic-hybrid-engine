@@ -1,0 +1,10 @@
+case	step	drop	retain	holders	missing	structure	refs
+different-holders	1	BLOCKED_NO_PROVENANCE	ACCEPT_MULTI_SOURCE	A,B	-	Agent/trusts/Agent/+,Agent/trusts/Agent/-	p013,p014
+same-holder-conflict	1	BLOCKED_NO_PROVENANCE	BLOCKED_CONFLICT	A	-	Agent/trusts/Agent/+,Agent/trusts/Agent/-	p015,p016
+different-times	1	BLOCKED_NO_PROVENANCE	ACCEPT_ATTRIBUTED	A	-	Agent/trusts/Agent/+	p017
+different-times	2	BLOCKED_NO_PROVENANCE	ACCEPT_ATTRIBUTED	A	-	Agent/trusts/Agent/+,Agent/trusts/Agent/-	p017,p018
+different-modes	1	BLOCKED_NO_PROVENANCE	ACCEPT_ATTRIBUTED	A	-	Agent/trusts/Agent/+,Agent/trusts/Agent/-	p019,p020
+missing-owner	1	BLOCKED_NO_PROVENANCE	BLOCKED_UNKNOWN_OWNER	-	-	Agent/trusts/Agent/+	p021
+mixed-owner-same-policy	1	DEFERRED	DEFERRED	-	has_permit	Agent/has_key/Resource/+	p022
+mixed-owner-same-policy	2	BLOCKED_NO_PROVENANCE	BLOCKED_MIXED_OWNERS	A,B	-	Agent/has_key/Resource/+,Agent/has_permit/Resource/+	p022,p023
+unresolved-seed	1	DEFERRED	DEFERRED	-	has_permit	Agent/has_key/Resource/+	p024

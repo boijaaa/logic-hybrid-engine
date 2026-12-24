@@ -1,0 +1,24 @@
+{
+  "execution": "Python reference only",
+  "native_compiled": false,
+  "input_rows": 51,
+  "lexical_units": 15,
+  "source_sha256": "56c38db86c388cf271bf17c5649a39a3222b009d57d8e49fc164d7b41c6b865a",
+  "prediction_rows": 786,
+  "prefix_tests": 51,
+  "witness_checks": 786,
+  "evaluation": {
+    "graph": {
+      "candidates": 385,
+      "hits": 136,
+      "evaluation_steps": 49,
+      "steps_with_hit": 48
+    },
+    "frequency": {
+      "candidates": 385,
+      "hits": 112,
+      "evaluation_steps": 49,
+      "steps_with_hit": 48
+    }
+  }
+}
